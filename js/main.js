@@ -7,6 +7,22 @@
 
   document.querySelector('#copyright-year').textContent = new Date().getFullYear();
 
+  const contactConfig = window.SITE_CONFIG || {};
+  document.querySelectorAll('.contact-config').forEach(link => {
+    const value = link.dataset.contact === 'linkedin' ? contactConfig.linkedinUrl : contactConfig.emailAddress;
+    if (value) {
+      link.href = link.dataset.contact === 'email' ? `mailto:${value}` : value;
+      if (link.dataset.contact === 'linkedin') {
+        link.target = '_blank';
+        link.rel = 'noreferrer';
+      }
+    } else {
+      link.setAttribute('aria-disabled', 'true');
+      link.title = `Add a verified ${link.dataset.contact} value in js/site-config.js`;
+      link.addEventListener('click', event => event.preventDefault());
+    }
+  });
+
   const closeMenu = () => {
     nav.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
@@ -18,6 +34,13 @@
     toggle.setAttribute('aria-expanded', String(!isOpen));
     toggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
     nav.classList.toggle('open', !isOpen);
+  });
+
+  document.addEventListener('click', event => {
+    if (toggle.getAttribute('aria-expanded') === 'true' && !nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 740) closeMenu();
   });
 
   navLinks.forEach(link => link.addEventListener('click', closeMenu));
