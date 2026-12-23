@@ -31,13 +31,16 @@
     credentialLink.href = contactConfig.awsCredentialUrl;
     credentialLink.target = '_blank';
     credentialLink.rel = 'noopener noreferrer';
-    credentialLink.append(...credentialTitle.childNodes);
+    credentialLink.textContent = credentialTitle.textContent;
     const indicator = document.createElement('span');
     indicator.className = 'credential-external-indicator';
     indicator.setAttribute('aria-hidden', 'true');
     indicator.textContent = ' ↗';
     credentialLink.append(indicator);
-    credentialTitle.replaceWith(credentialLink);
+    credentialTitle.replaceChildren(credentialLink);
+    credentialTitle.closest('.recognition-card')
+      .querySelector('.aws-credential-note')?.remove();
+    document.querySelector('.credential-line small')?.remove();
   }
 
   const closeMenu = () => {

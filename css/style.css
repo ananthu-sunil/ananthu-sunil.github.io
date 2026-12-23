@@ -52,6 +52,7 @@ body{font-size:16px}
 .contact-placeholder{font-size:11px}
 .credential-title-link{color:inherit;text-decoration:none;transition:color .2s}
 .credential-title-link:hover{color:#b8d0ff}
+.credential-title-link:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .credential-external-indicator{color:var(--cyan);font-size:.78em;vertical-align:super}
 .skill-number,.project-period,.tech-float,.tech-float small,.art-caption,.arch-node>span,.arch-label{font-size:10px}
 .project-media{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
@@ -62,4 +63,4 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 .nav-links a:focus-visible{outline-offset:2px}
 @media(max-width:980px){.nav-links{gap:15px}.project-media{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){.hero h1{font-size:clamp(36px,8vw,52px)}.hero-lede{font-size:17px}.hero-actions{margin-top:30px}.nav-link{font-size:13px}.button{font-size:12px}.section-topline>p{font-size:15px}.project-media{grid-template-columns:1fr 1fr}.arch-node strong{font-size:10px}.arch-node small{font-size:10px}.arch-node>span{font-size:10px}.experience-list{font-size:14px}.footer-social a,.footer-copy{font-size:11px}}
-@media(max-width:420px){.hero h1{font-size:clamp(32px,8.5vw,40px)}.hero-name{font-size:1.15em}.hero-actions .button{padding-inline:9px;font-size:11px}.project-media{grid-template-columns:1fr}.media-placeholder{min-height:90px}.arch-node strong{font-size:9px}.arch-node small{font-size:10px}.arch-node>span{font-size:10px}.hero-art{min-height:350px}}
+@media(max-width:420px){.hero h1{font-size:clamp(32px,8.5vw,40px)}.hero-name{font-size:1.15em}.hero-actions .button{gap:8px;padding-inline:7px;font-size:10px}.project-media{grid-template-columns:1fr}.media-placeholder{min-height:90px}.arch-node strong{font-size:9px}.arch-node small{font-size:10px}.arch-node>span{font-size:10px}.hero-art{min-height:350px}}
