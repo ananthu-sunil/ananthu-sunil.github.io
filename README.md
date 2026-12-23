@@ -14,9 +14,11 @@ Open `index.html` in a browser, or use any static file server you already have i
 
 ## Personalize before publishing
 
-The supplied bio, certification, work history, achievements, and impact numbers are demonstration content from the portfolio brief. Review and confirm each detail before publishing. The temporary LinkedIn URL and `hello@example.com` email are placeholders. Search for `DEMO CONTENT`, `Temporary`, `placeholder`, and `example.com` in `index.html` to find details to update.
+Review the supplied biography, certification, work history, achievements, and impact details before publishing. LinkedIn and email links use `js/site-config.js` (`linkedinUrl` and `emailAddress`). The AWS certification title links to the configured `awsCredentialUrl` when present.
 
-Place the real resume at `assets/resume.pdf`; the download links already point there. No placeholder PDF is included. The Sitepulse repository link points to `https://github.com/ananthu-sunil/sitepulse` as supplied.
+Place the real resume at `assets/resume.pdf`; both download links use the filename `Ananthu-S-Resume.pdf`. No placeholder PDF is included.
+
+The SitePulse project displays its dashboard, monitoring, and settings screenshots from `assets/`. Its repository and Actions workflow links are available in the project card. A live GitHub Actions badge reports the main-branch release pipeline status; it is served directly from GitHub and falls back to a workflow link if the image cannot load.
 
 ## Structure
 
@@ -25,6 +27,7 @@ Place the real resume at `assets/resume.pdf`; the download links already point t
 ├── index.html
 ├── css/style.css
 ├── js/main.js
+├── js/site-config.js
 ├── assets/favicon.svg
 ├── assets/og-card.svg
 └── .github/workflows/deploy.yml
