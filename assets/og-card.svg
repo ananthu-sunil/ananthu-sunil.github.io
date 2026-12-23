@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080b12"/><stop offset="1" stop-color="#111c31"/></linearGradient><radialGradient id="glow"><stop stop-color="#2563eb" stop-opacity=".34"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/><circle cx="995" cy="275" r="330" fill="url(#glow)"/>
+  <g fill="none" stroke="#28446d" opacity=".5"><path d="M730 80h390M730 130h390M730 180h390M730 230h390M730 280h390M730 330h390M730 380h390M730 430h390M730 480h390M730 530h390"/><path d="M760 50v530M820 50v530M880 50v530M940 50v530M1000 50v530M1060 50v530M1120 50v530"/></g>
+  <text x="85" y="155" fill="#22d3ee" font-family="monospace" font-size="20" letter-spacing="5">CLOUD &amp; DEVOPS ENGINEER</text>
+  <text x="80" y="280" fill="#f8fafc" font-family="Arial,sans-serif" font-size="80" font-weight="700">ANANTHU S</text>
+  <text x="85" y="370" fill="#dce7f7" font-family="Arial,sans-serif" font-size="38">Engineering reliable infrastructure.</text>
+  <text x="85" y="425" fill="#83a9f5" font-family="Arial,sans-serif" font-size="38">Automating everything.</text>
+  <rect x="85" y="490" width="80" height="4" rx="2" fill="#22d3ee"/>
+  <text x="85" y="550" fill="#94a3b8" font-family="monospace" font-size="17">CLOUD · AUTOMATION · PLATFORM ENGINEERING</text>
+</svg>
