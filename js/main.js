@@ -7,6 +7,17 @@
 
   document.querySelector('#copyright-year').textContent = new Date().getFullYear();
 
+  const profilePhoto = document.querySelector('.profile-photo');
+  const heroVisual = profilePhoto?.closest('.hero-visual');
+  const showProfilePhoto = () => {
+    if (profilePhoto.naturalWidth > 0) {
+      profilePhoto.hidden = false;
+      heroVisual.classList.add('has-profile-photo');
+    }
+  };
+  profilePhoto?.addEventListener('load', showProfilePhoto);
+  if (profilePhoto?.complete) showProfilePhoto();
+
   const contactConfig = window.SITE_CONFIG || {};
   document.querySelectorAll('.contact-config').forEach(link => {
     const value = link.dataset.contact === 'linkedin' ? contactConfig.linkedinUrl : contactConfig.emailAddress;
