@@ -5,8 +5,6 @@
   const navLinks = [...document.querySelectorAll('.nav-link')];
   const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
 
-  document.querySelector('#copyright-year').textContent = new Date().getFullYear();
-
   const profilePhoto = document.querySelector('.profile-photo');
   const heroVisual = profilePhoto?.closest('.hero-visual');
   const showProfilePhoto = () => {

@@ -16,7 +16,9 @@ Open `index.html` in a browser, or use any static file server you already have i
 
 Review the supplied biography, certification, work history, achievements, and impact details before publishing. LinkedIn and email links use `js/site-config.js` (`linkedinUrl` and `emailAddress`). The AWS certification title links to the configured `awsCredentialUrl` when present.
 
-Place the real resume at `assets/resume.pdf`; both download links use the filename `Ananthu-S-Resume.pdf`. No placeholder PDF is included. The Sitepulse repository link points to `https://github.com/ananthu-sunil/sitepulse` as supplied. The hidden SitePulse screenshot gallery can be enabled after its placeholder content is replaced with verified screenshots.
+Place the real resume at `assets/resume.pdf`; both download links use the filename `Ananthu-S-Resume.pdf`. No placeholder PDF is included.
+
+The SitePulse project displays its dashboard, monitoring, and settings screenshots from `assets/`. Its repository and Actions workflow links are available in the project card. A live GitHub Actions badge reports the main-branch release pipeline status; it is served directly from GitHub and falls back to a workflow link if the image cannot load.
 
 ## Structure
 
