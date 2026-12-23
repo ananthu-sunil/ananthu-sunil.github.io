@@ -1,4 +1,4 @@
-/* Keep credential verification unset until the actual URL is supplied. */
+/* Centralized contact and credential verification links. */
 window.SITE_CONFIG = Object.freeze({
   linkedinUrl: "https://www.linkedin.com/in/ananthu-sunil",
   emailAddress: "ananthusunil.me@gmail.com",

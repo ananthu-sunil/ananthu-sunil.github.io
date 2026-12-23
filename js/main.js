@@ -49,9 +49,6 @@
     indicator.textContent = ' ↗';
     credentialLink.append(indicator);
     credentialTitle.replaceChildren(credentialLink);
-    credentialTitle.closest('.recognition-card')
-      .querySelector('.aws-credential-note')?.remove();
-    document.querySelector('.credential-line small')?.remove();
   }
 
   const closeMenu = () => {

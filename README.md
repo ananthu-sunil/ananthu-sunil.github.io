@@ -14,9 +14,9 @@ Open `index.html` in a browser, or use any static file server you already have i
 
 ## Personalize before publishing
 
-The supplied bio, certification, work history, achievements, and impact numbers are demonstration content from the portfolio brief. Review and confirm each detail before publishing. LinkedIn and email links use `js/site-config.js` (`linkedinUrl` and `emailAddress`). The AWS certification link remains disabled until `awsCredentialUrl` is set to the actual verification page.
+Review the supplied biography, certification, work history, achievements, and impact details before publishing. LinkedIn and email links use `js/site-config.js` (`linkedinUrl` and `emailAddress`). The AWS certification title links to the configured `awsCredentialUrl` when present.
 
-Place the real resume at `assets/resume.pdf`; both download links use the filename `Ananthu-S-Resume.pdf`. No placeholder PDF is included. The Sitepulse repository link points to `https://github.com/ananthu-sunil/sitepulse` as supplied. The four SitePulse screenshot panels are optional placeholders; replace their markup with real images when verified screenshots are available.
+Place the real resume at `assets/resume.pdf`; both download links use the filename `Ananthu-S-Resume.pdf`. No placeholder PDF is included. The Sitepulse repository link points to `https://github.com/ananthu-sunil/sitepulse` as supplied. The hidden SitePulse screenshot gallery can be enabled after its placeholder content is replaced with verified screenshots.
 
 ## Structure
 
