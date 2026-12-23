@@ -18,6 +18,15 @@
   profilePhoto?.addEventListener('load', showProfilePhoto);
   if (profilePhoto?.complete) showProfilePhoto();
 
+  const pipelineBadge = document.querySelector('.pipeline-badge');
+  const pipelineFallback = document.querySelector('.pipeline-fallback');
+  const showPipelineFallback = () => {
+    pipelineBadge.hidden = true;
+    pipelineFallback.hidden = false;
+  };
+  pipelineBadge?.addEventListener('error', showPipelineFallback);
+  if (pipelineBadge?.complete && pipelineBadge.naturalWidth === 0) showPipelineFallback();
+
   const contactConfig = window.SITE_CONFIG || {};
   document.querySelectorAll('.contact-config').forEach(link => {
     const value = link.dataset.contact === 'linkedin' ? contactConfig.linkedinUrl : contactConfig.emailAddress;
