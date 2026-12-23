@@ -1,5 +1,6 @@
-/* Add verified contact details here. Keep either value empty until confirmed. */
+/* Keep credential verification unset until the actual URL is supplied. */
 window.SITE_CONFIG = Object.freeze({
-  linkedinUrl: "www.linkedin.com/in/ananthu-sunil",
-  emailAddress: "ananthusunil.me@gmail.com"
+  linkedinUrl: "https://www.linkedin.com/in/ananthu-sunil",
+  emailAddress: "ananthusunil.me@gmail.com",
+  awsCredentialUrl: ""
 });

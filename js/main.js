@@ -14,7 +14,7 @@
       link.href = link.dataset.contact === 'email' ? `mailto:${value}` : value;
       if (link.dataset.contact === 'linkedin') {
         link.target = '_blank';
-        link.rel = 'noreferrer';
+        link.rel = 'noopener noreferrer';
       }
     } else {
       link.setAttribute('aria-disabled', 'true');
@@ -22,6 +22,23 @@
       link.addEventListener('click', event => event.preventDefault());
     }
   });
+
+  const credentialTitle = document.querySelector('.recognition-card .detail-label')
+    ?.closest('.recognition-card')?.querySelector('h3');
+  if (credentialTitle && contactConfig.awsCredentialUrl) {
+    const credentialLink = document.createElement('a');
+    credentialLink.className = 'credential-title-link';
+    credentialLink.href = contactConfig.awsCredentialUrl;
+    credentialLink.target = '_blank';
+    credentialLink.rel = 'noopener noreferrer';
+    credentialLink.append(...credentialTitle.childNodes);
+    const indicator = document.createElement('span');
+    indicator.className = 'credential-external-indicator';
+    indicator.setAttribute('aria-hidden', 'true');
+    indicator.textContent = ' ↗';
+    credentialLink.append(indicator);
+    credentialTitle.replaceWith(credentialLink);
+  }
 
   const closeMenu = () => {
     nav.classList.remove('open');

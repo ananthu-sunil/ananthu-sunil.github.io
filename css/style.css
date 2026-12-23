@@ -50,6 +50,9 @@ body{font-size:16px}
 .footer-copy{font-size:11px}
 .footer-brand small{font-size:11px}
 .contact-placeholder{font-size:11px}
+.credential-title-link{color:inherit;text-decoration:none;transition:color .2s}
+.credential-title-link:hover{color:#b8d0ff}
+.credential-external-indicator{color:var(--cyan);font-size:.78em;vertical-align:super}
 .skill-number,.project-period,.tech-float,.tech-float small,.art-caption,.arch-node>span,.arch-label{font-size:10px}
 .project-media{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
 .media-placeholder{display:flex;min-width:0;min-height:116px;flex-direction:column;justify-content:space-between;margin:0;padding:12px;border:1px dashed rgba(96,165,250,.32);border-radius:5px;background:linear-gradient(145deg,rgba(37,99,235,.055),rgba(16,21,34,.5));color:#9aabc1}
